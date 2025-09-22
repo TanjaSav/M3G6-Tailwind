@@ -24,4 +24,4 @@ This project includes three main pages:
 - Visual Studio Code
 
 ## Live Demo
-[Visit the live site](https://)
+[Visit the live site](https://tanjasav.github.io/M3G6-Tailwind/)
